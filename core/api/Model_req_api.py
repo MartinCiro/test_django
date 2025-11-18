@@ -25,7 +25,7 @@ class BaseAPIView(viewsets.ModelViewSet):
     permisos = ["Lee", "Escribe", "Actualiza", "Elimina"]
 
     # Si se desea permitir el acceso sin autenticación, descomentar la siguiente línea
-    # permission_classes = [AllowAny]
+    permission_classes = [AllowAny]
 
     # =============================
     # 🚀 MÉTODOS DE AUTENTICACIÓN
