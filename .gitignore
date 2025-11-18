@@ -1,0 +1,37 @@
+# Archivos de Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+
+# Entornos virtuales
+venv/
+.env/
+*.env
+
+# Archivos de configuración de IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Configuración y dependencias de Django
+db.sqlite3
+media/
+staticfiles/
+
+# Archivos de logs y depuración
+*.log
+debug.log
+
+# Docker y compilaciones
+*.dockerfile
+docker-compose.override.yml
+__pycache__/
+node_modules
+package-lock.json
+src
+ejemploCausacion.py
+exampleCausacion.py
+refreshTokenExample.py
+scrapping_front
+causacion*

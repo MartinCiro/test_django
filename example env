@@ -1,0 +1,3 @@
+DB_NAME=nom_bd
+DB_USER=nom_user
+DB_PASSWORD=pass_user_db

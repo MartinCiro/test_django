@@ -1,0 +1,7 @@
+Django==5.2
+djangorestframework==3.16.0
+djangorestframework-simplejwt
+django_extensions
+django-environ
+pymysql
+django-cors-headers
